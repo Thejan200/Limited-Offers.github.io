@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore selected products and discover interesting finds. Review product details and current prices on the seller's website before buying.">
+  <meta name="theme-color" content="#17191d">
+  <title>Limited Offers | Discover Products Worth Having</title>
+  <link rel="preconnect" href="https://ae-pic-a1.aliexpress-media.com">
+  <style>
+    :root{color-scheme:dark;--bg:#111318;--panel:#1b1e25;--gold:#e7bb70;--text:#f7f4ed;--muted:#b4b3b0;--line:#ffffff18}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit}
+    .wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    header{border-bottom:1px solid var(--line);background:#111318}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:22px;font-weight:800;letter-spacing:.2px}
+    .brand span{color:var(--gold)}
+    .nav a:last-child{font-size:14px;color:var(--muted);text-decoration:none}
+    .hero{text-align:center;padding:82px 18px 68px;background:radial-gradient(ellipse at 50% 0%,#9d75352b,transparent 65%),linear-gradient(180deg,#1b1d23,#111318)}
+    .eyebrow{font-size:11px;letter-spacing:3px;font-weight:800;color:var(--gold);text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,62px);line-height:1.1;letter-spacing:-1.8px;margin:18px auto;max-width:780px}
+    h1 span{color:var(--gold)}
+    .hero p{max-width:620px;margin:0 auto 28px;color:var(--muted);font-size:16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#1a1711;text-decoration:none;font-weight:800;border-radius:7px;padding:13px 22px;transition:transform .2s,background .2s}
+    .btn:hover{background:#f2ce91;transform:translateY(-2px)}
+    main{padding:66px 0 76px}
+    .section-head{text-align:center;margin-bottom:34px}
+    h2{font-size:clamp(26px,4vw,36px);margin:8px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .product{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:980px;margin:auto;box-shadow:0 18px 55px #0003}
+    .gallery{padding:14px;background:#15171d;min-width:0}
+    .gallery input{position:absolute;opacity:0;pointer-events:none}
+    .slides{position:relative;aspect-ratio:1/1;background:#20232b;border-radius:10px;overflow:hidden}
+    .slide{display:none;position:absolute;inset:0}
+    .slide img{width:100%;height:100%;object-fit:contain;display:block}
+    #pic1:checked~.slides .slide:nth-child(1),
+    #pic2:checked~.slides .slide:nth-child(2),
+    #pic3:checked~.slides .slide:nth-child(3),
+    #pic4:checked~.slides .slide:nth-child(4),
+    #pic5:checked~.slides .slide:nth-child(5),
+    #pic6:checked~.slides .slide:nth-child(6),
+    #pic7:checked~.slides .slide:nth-child(7),
+    #pic8:checked~.slides .slide:nth-child(8),
+    #pic9:checked~.slides .slide:nth-child(9),
+    #pic10:checked~.slides .slide:nth-child(10){display:block}
+    .arrows{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 10px;pointer-events:none}
+    .arrows label{pointer-events:auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#111c;color:#fff;border:1px solid #ffffff55;font-size:25px;line-height:1;cursor:pointer;user-select:none}
+    .arrows label:hover{background:#111e}
+    .dots{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;padding:14px 4px 2px}
+    .dots label{width:9px;height:9px;border-radius:50%;background:#686a70;cursor:pointer}
+    #pic1:checked~.dots label:nth-child(1),#pic2:checked~.dots label:nth-child(2),#pic3:checked~.dots label:nth-child(3),#pic4:checked~.dots label:nth-child(4),#pic5:checked~.dots label:nth-child(5),#pic6:checked~.dots label:nth-child(6),#pic7:checked~.dots label:nth-child(7),#pic8:checked~.dots label:nth-child(8),#pic9:checked~.dots label:nth-child(9),#pic10:checked~.dots label:nth-child(10){background:var(--gold);transform:scale(1.25)}
+    .details{padding:clamp(22px,4vw,38px);align-self:center}
+    .tag{font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:800}
+    h3{font-size:clamp(22px,3vw,29px);line-height:1.3;margin:12px 0}
+    .rating{color:var(--gold);font-size:14px;margin:8px 0}
+    .price{font-size:30px;font-weight:900;margin:12px 0 2px}
+    .small{font-size:12px;color:var(--muted)}
+    .description{color:#d0cec8;font-size:14px;margin:18px 0}
+    .option{font-size:13px;color:var(--muted);margin:0 0 20px}
+    .details .btn{width:100%;margin-top:4px}
+    .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:42px auto 0;max-width:980px}
+    .trust article{border:1px solid var(--line);background:#191c22;border-radius:10px;padding:20px;text-align:center}
+    .trust strong{display:block;font-size:14px;margin-bottom:5px}
+    .trust p{font-size:12px;color:var(--muted);margin:0}
+    .notice{max-width:820px;margin:36px auto 0;padding:16px 18px;border:1px solid #e7bb7040;border-radius:9px;color:#d4d0c7;font-size:12px;text-align:center}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:#aaa;font-size:12px;text-align:center}
+    footer a{color:var(--gold);text-decoration:none}
+    @media(max-width:760px){.product{grid-template-columns:1fr}.gallery{padding:10px}.slides{aspect-ratio:1/1}.details{padding:24px}.trust{grid-template-columns:1fr}.hero{padding:64px 18px 54px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Limited <span>Offers</span></div>
+      <a href="#featured">Explore featured product ↓</a>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="eyebrow">Discover · Explore · Compare</div>
+    <h1>Find products <span>worth discovering.</span></h1>
+    <p>Explore a carefully presented selection of interesting finds. Check the seller's latest product information before making a purchase.</p>
+    <a class="btn" href="#featured">Explore featured product&nbsp; →</a>
+  </section>
+  <main class="wrap" id="featured">
+    <div class="section-head">
+      <div class="eyebrow">Selected find</div>
+      <h2>Featured Product</h2>
+      <p>Product information and availability can change. Always confirm details on the seller's page.</p>
+    </div>
+    <article class="product">
+      <div class="gallery" aria-label="Product image gallery">
+        <input type="radio" name="product-gallery" id="pic1" checked>
+        <input type="radio" name="product-gallery" id="pic2">
+        <input type="radio" name="product-gallery" id="pic3">
+        <input type="radio" name="product-gallery" id="pic4">
+        <input type="radio" name="product-gallery" id="pic5">
+        <input type="radio" name="product-gallery" id="pic6">
+        <input type="radio" name="product-gallery" id="pic7">
+        <input type="radio" name="product-gallery" id="pic8">
+        <input type="radio" name="product-gallery" id="pic9">
+        <input type="radio" name="product-gallery" id="pic10">
+        <div class="slides">
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S9a58049ad126450fb804479c4769df73n.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, main product view" fetchpriority="high"><div class="arrows"><label for="pic10" aria-label="Previous image">‹</label><label for="pic2" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sc0b7dc7340d743fea92a98b2615ea08dD.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, product view 2" loading="lazy"><div class="arrows"><label for="pic1" aria-label="Previous image">‹</label><label for="pic3" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S7079822217e449ef8ce70dae0cb13c96t.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, product view 3" loading="lazy"><div class="arrows"><label for="pic2" aria-label="Previous image">‹</label><label for="pic4" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Scd03427063524e05af38afd35d8b2c73u.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, product view 4" loading="lazy"><div class="arrows"><label for="pic3" aria-label="Previous image">‹</label><label for="pic5" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sd17b1fe7bfd34a51abbf8283160ee6c2A.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, product view 5" loading="lazy"><div class="arrows"><label for="pic4" aria-label="Previous image">‹</label><label for="pic6" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S0c374ef2ca0841de8855ce1c59c7012dJ.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, product view 6" loading="lazy"><div class="arrows"><label for="pic5" aria-label="Previous image">‹</label><label for="pic7" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sba89545671b347bebb961c7d358655498.png_220x220.png_.avif" alt="Women's hooded knit cardigan, product view 7" loading="lazy"><div class="arrows"><label for="pic6" aria-label="Previous image">‹</label><label for="pic8" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S287820bd2e79405cb37f8d3cab6a0c6b5.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, product view 8" loading="lazy"><div class="arrows"><label for="pic7" aria-label="Previous image">‹</label><label for="pic9" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sf94ea052d7934bc5bedc45c961bfccbbj.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, product view 9" loading="lazy"><div class="arrows"><label for="pic8" aria-label="Previous image">‹</label><label for="pic10" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S195ede41c39e471584c364beaa074947R.jpg_220x220q75.jpg_.avif" alt="Women's hooded knit cardigan, product view 10" loading="lazy"><div class="arrows"><label for="pic9" aria-label="Previous image">‹</label><label for="pic1" aria-label="Next image">›</label></div></div>
+        </div>
+        <div class="dots" aria-label="Choose product image">
+          <label for="pic1" aria-label="Show image 1"></label><label for="pic2" aria-label="Show image 2"></label><label for="pic3" aria-label="Show image 3"></label><label for="pic4" aria-label="Show image 4"></label><label for="pic5" aria-label="Show image 5"></label><label for="pic6" aria-label="Show image 6"></label><label for="pic7" aria-label="Show image 7"></label><label for="pic8" aria-label="Show image 8"></label><label for="pic9" aria-label="Show image 9"></label><label for="pic10" aria-label="Show image 10"></label>
+        </div>
+      </div>
+      <div class="details">
+        <div class="tag">FEATURED FIND 01</div>
+        <h3>Women's Natural Fox Fur Hooded Knit Cardigan</h3>
+        <div class="rating" aria-label="Listing rating information">★★★★★ <strong>4.5/5</strong> <span class="small">· 71 reviews · 487 sold</span></div>
+        <div class="price">$68.19</div>
+        <div class="small">Price shown in the supplied product information; seller price and availability may change.</div>
+        <p class="description">A hooded knit cardigan with long sleeves and a zip-front design. Review the seller's current photos, material details, sizing information and customer feedback before ordering.</p>
+        <p class="option">Previously selected option: Khaki fox2 · One Size. Confirm the selected variant and size on the seller's page.</p>
+        <a class="btn" href="https://s.click.aliexpress.com/e/_c3tQzSe9" target="_blank" rel="nofollow sponsored noopener noreferrer">View product on AliExpress&nbsp; ↗</a>
+        <p class="small" style="margin-top:12px">You will be taken to the seller's listing to review current details and complete your purchase.</p>
+      </div>
+    </article>
+    <section class="trust" aria-label="Shopping information">
+      <article><strong>Check current details</strong><p>Prices, sizes, stock and delivery terms can change. Confirm them with the seller.</p></article>
+      <article><strong>Clear affiliate notice</strong><p>Some links may earn us a commission, at no extra cost to you.</p></article>
+      <article><strong>Shop on the seller's site</strong><p>Orders, payments, shipping and returns are handled by the seller or marketplace.</p></article>
+    </section>
+    <div class="notice">Product images and listing details are provided to help you identify the item. Please verify the exact product, materials, variant, final price, shipping and seller reviews on AliExpress before purchasing.</div>
+    <!-- Reserved affiliate links for products 2–4; do not publish until matching product details and images are supplied:
+         https://s.click.aliexpress.com/e/_c3hGhm65
+         https://s.click.aliexpress.com/e/_c4kd9qTB
+         https://s.click.aliexpress.com/e/_c35o0gmN
+    -->
+  </main>
+  <footer><div class="wrap">© 2026 Limited Offers · <a href="affiliate-disclosure.html">Affiliate disclosure</a></div></footer>
+</body>
+</html>
