@@ -103,6 +103,17 @@
     .category-subtitle{color:var(--gold);font-size:.72em}
     .big-offers-section{padding:24px 0 12px;border:1px dashed #e7bb7055;border-radius:14px;background:linear-gradient(135deg,#1b1e25,#17191f)}
     .big-offers-section .section-head{margin:0;padding:24px 18px}
+
+    .offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:0 22px 26px}
+    .offer-card{min-width:0;display:flex;flex-direction:column;gap:14px;padding:18px;border:1px solid var(--line);border-radius:12px;background:#15171d}
+    .offer-card-head{min-height:118px}
+    .offer-number{font-size:10px;letter-spacing:2px;color:var(--gold);font-weight:800}
+    .offer-card h3{font-size:18px;line-height:1.35;margin:8px 0}
+    .offer-period{font-size:12px;color:var(--muted);margin:8px 0 0}
+    .offer-period strong{color:var(--text)}
+    .offer-banner-link{display:block;width:100%;border-radius:7px;overflow:hidden;background:#24232a}
+    .offer-banner{display:block;width:100%;height:auto;aspect-ratio:725/90;object-fit:contain}
+    .offer-btn{width:100%;margin-top:auto}
     .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:42px auto 0;max-width:980px}
     .trust article{border:1px solid var(--line);background:#191c22;border-radius:10px;padding:20px;text-align:center}
     .trust strong{display:block;font-size:14px;margin-bottom:5px}
@@ -110,7 +121,7 @@
     .notice{max-width:820px;margin:36px auto 0;padding:16px 18px;border:1px solid #e7bb7040;border-radius:9px;color:#d4d0c7;font-size:12px;text-align:center}
     footer{border-top:1px solid var(--line);padding:24px 0;color:#aaa;font-size:12px;text-align:center}
     footer a{color:var(--gold);text-decoration:none}
-    @media(max-width:760px){.category-nav{grid-template-columns:1fr}.category-card{padding:18px}.product{grid-template-columns:1fr}.gallery{padding:10px}.slides{aspect-ratio:1/1}.details{padding:24px}.trust{grid-template-columns:1fr}.hero{padding:64px 18px 54px}}
+    @media(max-width:760px){.offer-grid{grid-template-columns:1fr;padding:0 14px 18px}.offer-card-head{min-height:0}.category-nav{grid-template-columns:1fr}.category-card{padding:18px}.product{grid-template-columns:1fr}.gallery{padding:10px}.slides{aspect-ratio:1/1}.details{padding:24px}.trust{grid-template-columns:1fr}.hero{padding:64px 18px 54px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
@@ -317,7 +328,53 @@
       <div class="section-head">
         <div class="eyebrow">CATEGORY 02 · EXCLUSIVE OFFERS</div>
         <h2>90% Big Off offers <span class="category-subtitle">(for only our users)</span></h2>
-        <p>Exclusive offers will be added to this category later.</p>
+        <p>Choose the offer for your eligible region. Each banner and Get Offer button opens its matching AliExpress offer.</p>
+      </div>
+      <div class="offer-grid">
+      <article class="offer-card">
+        <div class="offer-card-head">
+          <span class="offer-number">OFFER 01</span>
+          <h3>1130-1203 Cyber Monday (for FR)</h3>
+          <p class="offer-period">Sale period: <strong>30th November–3rd December, 2026 PT.</strong></p>
+        </div>
+        <a class="offer-banner-link" href="https://s.click.aliexpress.com/e/_c4pGkB77?bz=300*250" target="_parent" rel="nofollow sponsored noopener noreferrer" aria-label="Get 1130-1203 Cyber Monday (for FR)">
+          <img class="offer-banner" src="https://ae-pic-a1.aliexpress-media.com/kf/S57b68865d9554fbf8248ee6d0ba1e942S.png" alt="Cyber Monday offer banner for FR" width="725" height="90" loading="lazy">
+        </a>
+        <a class="btn offer-btn" href="https://s.click.aliexpress.com/e/_c4pGkB77?bz=300*250" target="_blank" rel="nofollow sponsored noopener noreferrer">Get Offer&nbsp; ↗</a>
+      </article>
+      <article class="offer-card">
+        <div class="offer-card-head">
+          <span class="offer-number">OFFER 02</span>
+          <h3>1130-1203 Cyber Monday (for BR)</h3>
+          <p class="offer-period">Sale period: <strong>30th November–3rd December, 2026 PT.</strong></p>
+        </div>
+        <a class="offer-banner-link" href="https://s.click.aliexpress.com/e/_c2Rl8E7n?bz=300*250" target="_parent" rel="nofollow sponsored noopener noreferrer" aria-label="Get 1130-1203 Cyber Monday (for BR)">
+          <img class="offer-banner" src="https://ae-pic-a1.aliexpress-media.com/kf/S45374af4dece42609e7c183a66f417a3B.png" alt="Cyber Monday offer banner for BR" width="725" height="90" loading="lazy">
+        </a>
+        <a class="btn offer-btn" href="https://s.click.aliexpress.com/e/_c2Rl8E7n?bz=300*250" target="_blank" rel="nofollow sponsored noopener noreferrer">Get Offer&nbsp; ↗</a>
+      </article>
+      <article class="offer-card">
+        <div class="offer-card-head">
+          <span class="offer-number">OFFER 03</span>
+          <h3>1130-1203 Cyber Monday (for US)</h3>
+          <p class="offer-period">Sale period: <strong>30th November–3rd December, 2026 PT.</strong></p>
+        </div>
+        <a class="offer-banner-link" href="https://s.click.aliexpress.com/e/_c3lbnP9J?bz=300*250" target="_parent" rel="nofollow sponsored noopener noreferrer" aria-label="Get 1130-1203 Cyber Monday (for US)">
+          <img class="offer-banner" src="https://ae-pic-a1.aliexpress-media.com/kf/S72129c48c3d542c5bc9c1a55912c371bV.png" alt="Cyber Monday offer banner for US" width="725" height="90" loading="lazy">
+        </a>
+        <a class="btn offer-btn" href="https://s.click.aliexpress.com/e/_c3lbnP9J?bz=300*250" target="_blank" rel="nofollow sponsored noopener noreferrer">Get Offer&nbsp; ↗</a>
+      </article>
+      <article class="offer-card">
+        <div class="offer-card-head">
+          <span class="offer-number">OFFER 04</span>
+          <h3>1130-1203 Cyber Monday (for Others - TOTAL &amp; Countries EXCLUDING: RU, UZ, AM, KZ, TJ, BY, MD, AZ, TM, KG, GE)</h3>
+          <p class="offer-period">Sale period: <strong>30th November–3rd December, 2026 PT.</strong></p>
+        </div>
+        <a class="offer-banner-link" href="https://s.click.aliexpress.com/e/_c4cJ2t5J?bz=300*250" target="_parent" rel="nofollow sponsored noopener noreferrer" aria-label="Get 1130-1203 Cyber Monday (for Others - TOTAL and Countries EXCLUDING: RU, UZ, AM, KZ, TJ, BY, MD, AZ, TM, KG, GE)">
+          <img class="offer-banner" src="https://ae-pic-a1.aliexpress-media.com/kf/Sf9a418e7ba9940cb83d9b9fa046a6677V.png" alt="Cyber Monday offer banner for other eligible countries" width="725" height="90" loading="lazy">
+        </a>
+        <a class="btn offer-btn" href="https://s.click.aliexpress.com/e/_c4cJ2t5J?bz=300*250" target="_blank" rel="nofollow sponsored noopener noreferrer">Get Offer&nbsp; ↗</a>
+      </article>
       </div>
     </section>
 
