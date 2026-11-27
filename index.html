@@ -56,6 +56,18 @@
     #p2pic6:checked~.slides .slide:nth-child(6),
     #p2pic7:checked~.slides .slide:nth-child(7){display:block}
     #p2pic1:checked~.dots label:nth-child(1),    #p2pic2:checked~.dots label:nth-child(2),    #p2pic3:checked~.dots label:nth-child(3),    #p2pic4:checked~.dots label:nth-child(4),    #p2pic5:checked~.dots label:nth-child(5),    #p2pic6:checked~.dots label:nth-child(6),    #p2pic7:checked~.dots label:nth-child(7){background:var(--gold);transform:scale(1.25)}
+    /* Product 3 gallery controls are isolated from the first two galleries. */
+    #p3pic1:checked~.slides .slide:nth-child(1),
+    #p3pic2:checked~.slides .slide:nth-child(2),
+    #p3pic3:checked~.slides .slide:nth-child(3),
+    #p3pic4:checked~.slides .slide:nth-child(4),
+    #p3pic5:checked~.slides .slide:nth-child(5),
+    #p3pic6:checked~.slides .slide:nth-child(6),
+    #p3pic7:checked~.slides .slide:nth-child(7),
+    #p3pic8:checked~.slides .slide:nth-child(8),
+    #p3pic9:checked~.slides .slide:nth-child(9),
+    #p3pic10:checked~.slides .slide:nth-child(10){display:block}
+    #p3pic1:checked~.dots label:nth-child(1),#p3pic2:checked~.dots label:nth-child(2),#p3pic3:checked~.dots label:nth-child(3),#p3pic4:checked~.dots label:nth-child(4),#p3pic5:checked~.dots label:nth-child(5),#p3pic6:checked~.dots label:nth-child(6),#p3pic7:checked~.dots label:nth-child(7),#p3pic8:checked~.dots label:nth-child(8),#p3pic9:checked~.dots label:nth-child(9),#p3pic10:checked~.dots label:nth-child(10){background:var(--gold);transform:scale(1.25)}
     .arrows{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 10px;pointer-events:none}
     .arrows label{pointer-events:auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#111c;color:#fff;border:1px solid #ffffff55;font-size:25px;line-height:1;cursor:pointer;user-select:none}
     .arrows label:hover{background:#111e}
@@ -182,14 +194,62 @@
         <p class="small" style="margin-top:12px">Listing details, seller rating, price and stock may change. Confirm the current information on AliExpress.</p>
       </div>
     </article>
+<article class="product">
+      <div class="gallery" aria-label="Third product image gallery">
+        <input type="radio" name="product3-gallery" id="p3pic1">
+        <input type="radio" name="product3-gallery" id="p3pic2">
+        <input type="radio" name="product3-gallery" id="p3pic3">
+        <input type="radio" name="product3-gallery" id="p3pic4" checked>
+        <input type="radio" name="product3-gallery" id="p3pic5">
+        <input type="radio" name="product3-gallery" id="p3pic6">
+        <input type="radio" name="product3-gallery" id="p3pic7">
+        <input type="radio" name="product3-gallery" id="p3pic8">
+        <input type="radio" name="product3-gallery" id="p3pic9">
+        <input type="radio" name="product3-gallery" id="p3pic10">
+        <div class="slides">
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S3d66a2ee2ecf4e29aea5488b04203da4L.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 1" loading="lazy"><div class="arrows"><label for="p3pic10" aria-label="Previous image">‹</label><label for="p3pic2" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S692adc8a113f4960805ce47c7b92cdeci.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 2" loading="lazy"><div class="arrows"><label for="p3pic1" aria-label="Previous image">‹</label><label for="p3pic3" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Se2be3c248cd849e593d669f2f05301d0V.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 3" loading="lazy"><div class="arrows"><label for="p3pic2" aria-label="Previous image">‹</label><label for="p3pic4" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S83cbe8a68f87420bba080b4e72773f14r.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 4" fetchpriority="high"><div class="arrows"><label for="p3pic3" aria-label="Previous image">‹</label><label for="p3pic5" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sca45b11ea9a048cab6a46236c9d89485l.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 5" loading="lazy"><div class="arrows"><label for="p3pic4" aria-label="Previous image">‹</label><label for="p3pic6" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S4c340c4a21cc4dc7822df413d7e43089u.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 6" loading="lazy"><div class="arrows"><label for="p3pic5" aria-label="Previous image">‹</label><label for="p3pic7" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S9ed511453c0449c49ccf745ab208813aM.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 7" loading="lazy"><div class="arrows"><label for="p3pic6" aria-label="Previous image">‹</label><label for="p3pic8" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S494f79c6462640f3bf818dae3976a6329.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 8" loading="lazy"><div class="arrows"><label for="p3pic7" aria-label="Previous image">‹</label><label for="p3pic9" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S54249652242a439aa47e2a3558de3e94d.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 9" loading="lazy"><div class="arrows"><label for="p3pic8" aria-label="Previous image">‹</label><label for="p3pic10" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sd333d6100214402eaee015ed003a377bh.jpg_220x220q75.jpg_.avif" alt="Women's duck down puffer coat, product view 10" loading="lazy"><div class="arrows"><label for="p3pic9" aria-label="Previous image">‹</label><label for="p3pic1" aria-label="Next image">›</label></div></div>
+        </div>
+        <div class="dots" aria-label="Choose third product image">
+          <label for="p3pic1" aria-label="Show image 1"></label>
+          <label for="p3pic2" aria-label="Show image 2"></label>
+          <label for="p3pic3" aria-label="Show image 3"></label>
+          <label for="p3pic4" aria-label="Show image 4"></label>
+          <label for="p3pic5" aria-label="Show image 5"></label>
+          <label for="p3pic6" aria-label="Show image 6"></label>
+          <label for="p3pic7" aria-label="Show image 7"></label>
+          <label for="p3pic8" aria-label="Show image 8"></label>
+          <label for="p3pic9" aria-label="Show image 9"></label>
+          <label for="p3pic10" aria-label="Show image 10"></label>
+        </div>
+      </div>
+      <div class="details">
+        <div class="tag">FEATURED FIND 03</div>
+        <h3>Women's Duck Down Puffer Coat with Detachable Fur Trim</h3>
+        <div class="rating">Seller store rating: <strong>4.8/5</strong> <span class="small">· 1,000+ sold by store · 1 sold for this listing</span></div>
+        <div class="price">$162.05</div>
+        <div class="small">Price from the supplied AliExpress listing details; confirm the live price, discounts and delivery charges before purchase.</div>
+        <p class="description">A hooded women's puffer coat described in the listing as a lightweight duck-down jacket with detachable fur trim, multiple pockets and a full front opening. The supplied AI overview states 90% white duck down and 100–150 g down fill; verify the actual material and fill details with the seller before buying.</p>
+        <p class="option">Supplied selected variant: Black Beige · Size S (US 4). Other listed sizes: M (US 6), L (US 08/10). Listed color combinations include Black, Brown, Grey and Beige with different trim options; check the exact variant available.</p>
+        <a class="btn" href="https://s.click.aliexpress.com/e/_c4kd9qTB" target="_blank" rel="nofollow sponsored noopener noreferrer">View product on AliExpress&nbsp; ↗</a>
+        <p class="small" style="margin-top:12px">Confirm the exact color, size, down-fill composition, fur-trim material, seller details and current price on AliExpress.</p>
+      </div>
+    </article>
     <section class="trust" aria-label="Shopping information">
       <article><strong>Check current details</strong><p>Prices, sizes, stock and delivery terms can change. Confirm them with the seller.</p></article>
       <article><strong>Clear affiliate notice</strong><p>Some links may earn us a commission, at no extra cost to you.</p></article>
       <article><strong>Shop on the seller's site</strong><p>Orders, payments, shipping and returns are handled by the seller or marketplace.</p></article>
     </section>
     <div class="notice">Product images and listing details are provided to help you identify the item. Please verify the exact product, materials, variant, final price, shipping and seller reviews on AliExpress before purchasing.</div>
-    <!-- Reserved affiliate links for products 2–4; do not publish until matching product details and images are supplied:
-         https://s.click.aliexpress.com/e/_c4kd9qTB
+    <!-- Reserved affiliate link for product 4; do not publish until matching product details and images are supplied:
          https://s.click.aliexpress.com/e/_c35o0gmN
     -->
   </main>
