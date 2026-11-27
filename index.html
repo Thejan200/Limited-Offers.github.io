@@ -30,7 +30,7 @@
     .section-head{text-align:center;margin-bottom:34px}
     h2{font-size:clamp(26px,4vw,36px);margin:8px 0}
     .section-head p{color:var(--muted);margin:0}
-    .product{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:980px;margin:auto;box-shadow:0 18px 55px #0003}
+    .product{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:980px;margin:0 auto 28px;box-shadow:0 18px 55px #0003}
     .gallery{padding:14px;background:#15171d;min-width:0}
     .gallery input{position:absolute;opacity:0;pointer-events:none}
     .slides{position:relative;aspect-ratio:1/1;background:#20232b;border-radius:10px;overflow:hidden}
@@ -46,6 +46,16 @@
     #pic8:checked~.slides .slide:nth-child(8),
     #pic9:checked~.slides .slide:nth-child(9),
     #pic10:checked~.slides .slide:nth-child(10){display:block}
+
+    /* Product 2 gallery: isolated radio controls keep it independent from product 1. */
+    #p2pic1:checked~.slides .slide:nth-child(1),
+    #p2pic2:checked~.slides .slide:nth-child(2),
+    #p2pic3:checked~.slides .slide:nth-child(3),
+    #p2pic4:checked~.slides .slide:nth-child(4),
+    #p2pic5:checked~.slides .slide:nth-child(5),
+    #p2pic6:checked~.slides .slide:nth-child(6),
+    #p2pic7:checked~.slides .slide:nth-child(7){display:block}
+    #p2pic1:checked~.dots label:nth-child(1),    #p2pic2:checked~.dots label:nth-child(2),    #p2pic3:checked~.dots label:nth-child(3),    #p2pic4:checked~.dots label:nth-child(4),    #p2pic5:checked~.dots label:nth-child(5),    #p2pic6:checked~.dots label:nth-child(6),    #p2pic7:checked~.dots label:nth-child(7){background:var(--gold);transform:scale(1.25)}
     .arrows{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 10px;pointer-events:none}
     .arrows label{pointer-events:auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#111c;color:#fff;border:1px solid #ffffff55;font-size:25px;line-height:1;cursor:pointer;user-select:none}
     .arrows label:hover{background:#111e}
@@ -131,6 +141,47 @@
         <p class="small" style="margin-top:12px">You will be taken to the seller's listing to review current details and complete your purchase.</p>
       </div>
     </article>
+<article class="product">
+      <div class="gallery" aria-label="Second product image gallery">
+        <input type="radio" name="product2-gallery" id="p2pic1" checked>
+        <input type="radio" name="product2-gallery" id="p2pic2">
+        <input type="radio" name="product2-gallery" id="p2pic3">
+        <input type="radio" name="product2-gallery" id="p2pic4">
+        <input type="radio" name="product2-gallery" id="p2pic5">
+        <input type="radio" name="product2-gallery" id="p2pic6">
+        <input type="radio" name="product2-gallery" id="p2pic7">
+        <div class="slides">
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S1707843b9cc149058515617d85d8e51dW.jpg_220x220q75.jpg_.avif" alt="Women's fur-trim knit winter jacket, product view 1" fetchpriority="high"><div class="arrows"><label for="p2pic7" aria-label="Previous image">‹</label><label for="p2pic2" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S2d272a256e254cf28e25e6f25c7ab66bl.jpg_220x220q75.jpg_.avif" alt="Women's fur-trim knit winter jacket, product view 2" loading="lazy"><div class="arrows"><label for="p2pic1" aria-label="Previous image">‹</label><label for="p2pic3" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sbc48be0db00e493c83632f2502894d34W.jpg_220x220q75.jpg_.avif" alt="Women's fur-trim knit winter jacket, product view 3" loading="lazy"><div class="arrows"><label for="p2pic2" aria-label="Previous image">‹</label><label for="p2pic4" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S8de84b4e25c749018669268e40450aa08.jpg_220x220q75.jpg_.avif" alt="Women's fur-trim knit winter jacket, product view 4" loading="lazy"><div class="arrows"><label for="p2pic3" aria-label="Previous image">‹</label><label for="p2pic5" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sab9d683c2fdd4ed182cfac6947d7c1bcc.jpg_220x220q75.jpg_.avif" alt="Women's fur-trim knit winter jacket, product view 5" loading="lazy"><div class="arrows"><label for="p2pic4" aria-label="Previous image">‹</label><label for="p2pic6" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sdc7f29bc792546adad2e277f637471c4o.jpg_220x220q75.jpg_.avif" alt="Women's fur-trim knit winter jacket, product view 6" loading="lazy"><div class="arrows"><label for="p2pic5" aria-label="Previous image">‹</label><label for="p2pic7" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S4f4ed451158848cfa7c704b62c690fc2W.jpg_220x220q75.jpg_.avif" alt="Women's fur-trim knit winter jacket, product view 7" loading="lazy"><div class="arrows"><label for="p2pic6" aria-label="Previous image">‹</label><label for="p2pic1" aria-label="Next image">›</label></div></div>
+        </div>
+        <div class="dots" aria-label="Choose second product image">
+          <label for="p2pic1" aria-label="Show image 1"></label>
+          <label for="p2pic2" aria-label="Show image 2"></label>
+          <label for="p2pic3" aria-label="Show image 3"></label>
+          <label for="p2pic4" aria-label="Show image 4"></label>
+          <label for="p2pic5" aria-label="Show image 5"></label>
+          <label for="p2pic6" aria-label="Show image 6"></label>
+          <label for="p2pic7" aria-label="Show image 7"></label>
+        </div>
+      </div>
+      <div class="details">
+        <div class="tag">FEATURED FIND 02</div>
+        <h3>Elegant Luxury Women's Fur-Trim Thick Knit Winter Jacket</h3>
+        <div class="rating">Seller store rating: <strong>4.9/5</strong> <span class="small">· 2,000+ sold by store · 2 sold for this listing</span></div>
+        <div class="price">$124.14</div>
+        <div class="small">Price from the supplied AliExpress listing details; confirm the live price, coupons and delivery charges before purchase.</div>
+        <p class="description">An oversized, thick-knit women's jacket with a fur-trim detail, stand collar and zipper closure. The supplied listing describes a loose fit, medium stretch and an acrylic/polyester knit fabric for autumn and winter styling.</p>
+        <p class="option">Supplied selected color: Navy Blue · One Size. Other listed colors: Brown, Beige, Khaki, Red, Black and Grey. Check the exact color and measurements before ordering.</p>
+        <p class="option"><strong>Measurements shown:</strong> Bust 40.94 in · Length 20.87 in · Shoulder 14.96 in · Sleeve 23.23 in.</p>
+        <a class="btn" href="https://s.click.aliexpress.com/e/_c3hGhm65" target="_blank" rel="nofollow sponsored noopener noreferrer">View product on AliExpress&nbsp; ↗</a>
+        <p class="small" style="margin-top:12px">Listing details, seller rating, price and stock may change. Confirm the current information on AliExpress.</p>
+      </div>
+    </article>
     <section class="trust" aria-label="Shopping information">
       <article><strong>Check current details</strong><p>Prices, sizes, stock and delivery terms can change. Confirm them with the seller.</p></article>
       <article><strong>Clear affiliate notice</strong><p>Some links may earn us a commission, at no extra cost to you.</p></article>
@@ -138,7 +189,6 @@
     </section>
     <div class="notice">Product images and listing details are provided to help you identify the item. Please verify the exact product, materials, variant, final price, shipping and seller reviews on AliExpress before purchasing.</div>
     <!-- Reserved affiliate links for products 2–4; do not publish until matching product details and images are supplied:
-         https://s.click.aliexpress.com/e/_c3hGhm65
          https://s.click.aliexpress.com/e/_c4kd9qTB
          https://s.click.aliexpress.com/e/_c35o0gmN
     -->
