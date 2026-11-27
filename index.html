@@ -68,6 +68,13 @@
     #p3pic9:checked~.slides .slide:nth-child(9),
     #p3pic10:checked~.slides .slide:nth-child(10){display:block}
     #p3pic1:checked~.dots label:nth-child(1),#p3pic2:checked~.dots label:nth-child(2),#p3pic3:checked~.dots label:nth-child(3),#p3pic4:checked~.dots label:nth-child(4),#p3pic5:checked~.dots label:nth-child(5),#p3pic6:checked~.dots label:nth-child(6),#p3pic7:checked~.dots label:nth-child(7),#p3pic8:checked~.dots label:nth-child(8),#p3pic9:checked~.dots label:nth-child(9),#p3pic10:checked~.dots label:nth-child(10){background:var(--gold);transform:scale(1.25)}
+    /* Product 4 gallery controls are isolated from the other product galleries. */
+    #p4pic1:checked~.slides .slide:nth-child(1),
+    #p4pic2:checked~.slides .slide:nth-child(2),
+    #p4pic3:checked~.slides .slide:nth-child(3),
+    #p4pic4:checked~.slides .slide:nth-child(4),
+    #p4pic5:checked~.slides .slide:nth-child(5){display:block}
+    #p4pic1:checked~.dots label:nth-child(1),#p4pic2:checked~.dots label:nth-child(2),#p4pic3:checked~.dots label:nth-child(3),#p4pic4:checked~.dots label:nth-child(4),#p4pic5:checked~.dots label:nth-child(5){background:var(--gold);transform:scale(1.25)}
     .arrows{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 10px;pointer-events:none}
     .arrows label{pointer-events:auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#111c;color:#fff;border:1px solid #ffffff55;font-size:25px;line-height:1;cursor:pointer;user-select:none}
     .arrows label:hover{background:#111e}
@@ -243,15 +250,47 @@
         <p class="small" style="margin-top:12px">Confirm the exact color, size, down-fill composition, fur-trim material, seller details and current price on AliExpress.</p>
       </div>
     </article>
+
+    <article class="product">
+      <div class="gallery" aria-label="Fourth product image gallery">
+        <input type="radio" name="product4-gallery" id="p4pic1" checked>
+        <input type="radio" name="product4-gallery" id="p4pic2">
+        <input type="radio" name="product4-gallery" id="p4pic3">
+        <input type="radio" name="product4-gallery" id="p4pic4">
+        <input type="radio" name="product4-gallery" id="p4pic5">
+        <div class="slides">
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Saf0c545553874dcbb12867e8bb6e94f9s.jpg_220x220q75.jpg_.avif" alt="Women's wool and cashmere winter coat with fox fur collar, main product image" loading="lazy"><div class="arrows"><label for="p4pic5" aria-label="Previous image">‹</label><label for="p4pic2" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Se1e5084d4fd945e7a8da908b7b0e31038.jpg_220x220q75.jpg_.avif" alt="Women's wool and cashmere winter coat, product view 2" loading="lazy"><div class="arrows"><label for="p4pic1" aria-label="Previous image">‹</label><label for="p4pic3" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Saa578376d37241bfb59e4a28ec7f6c61X.jpg_220x220q75.jpg_.avif" alt="Women's wool and cashmere winter coat, product view 3" loading="lazy"><div class="arrows"><label for="p4pic2" aria-label="Previous image">‹</label><label for="p4pic4" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S4f52834f36b34c26b6ed9ff5f53e7095O.jpg_220x220q75.jpg_.avif" alt="Women's wool and cashmere winter coat, product view 4" loading="lazy"><div class="arrows"><label for="p4pic3" aria-label="Previous image">‹</label><label for="p4pic5" aria-label="Next image">›</label></div></div>
+          <div class="slide"><img src="https://ae-pic-a1.aliexpress-media.com/kf/S2e09bc532f574cc0b753db4c5038df28J.jpg_220x220q75.jpg_.avif" alt="Women's wool and cashmere winter coat, product view 5" loading="lazy"><div class="arrows"><label for="p4pic4" aria-label="Previous image">‹</label><label for="p4pic1" aria-label="Next image">›</label></div></div>
+        </div>
+        <div class="dots" aria-label="Choose fourth product image">
+          <label for="p4pic1" aria-label="Show image 1"></label>
+          <label for="p4pic2" aria-label="Show image 2"></label>
+          <label for="p4pic3" aria-label="Show image 3"></label>
+          <label for="p4pic4" aria-label="Show image 4"></label>
+          <label for="p4pic5" aria-label="Show image 5"></label>
+        </div>
+      </div>
+      <div class="details">
+        <div class="tag">FEATURED FIND 04</div>
+        <h3>Women's Real Fox Fur Collar Wool &amp; Cashmere Winter Coat</h3>
+        <div class="rating">★★★★☆ <strong>4.6/5</strong> <span class="small">· 7 reviews · 36 sold</span></div>
+        <div class="price">$195.19</div>
+        <div class="small">Price from the supplied AliExpress listing; discounts, coupons, delivery fees and final price may change.</div>
+        <p class="description">A women's autumn/winter coat presented in the listing with a natural fox-fur collar, covered-button front and a relaxed fit. The listing's AI-generated overview describes a 90% wool and 10% cashmere blend. As this is AI-generated listing text, confirm the actual fabric composition and fur details directly with the seller before purchase.</p>
+        <p class="option">Listed colors: Green, Ivory, Dark Beige and Orange. Sizes: S (US 4), M (US 6), L (US 08/10). Check the current color options, size availability and measurements on the seller's listing.</p>
+        <a class="btn" href="https://s.click.aliexpress.com/e/_c35o0gmN" target="_blank" rel="nofollow sponsored noopener noreferrer">View product on AliExpress&nbsp; ↗</a>
+        <p class="small" style="margin-top:12px">Verify the exact variant, material composition, fur-trim details, seller information and current price on AliExpress.</p>
+      </div>
+    </article>
     <section class="trust" aria-label="Shopping information">
       <article><strong>Check current details</strong><p>Prices, sizes, stock and delivery terms can change. Confirm them with the seller.</p></article>
       <article><strong>Clear affiliate notice</strong><p>Some links may earn us a commission, at no extra cost to you.</p></article>
       <article><strong>Shop on the seller's site</strong><p>Orders, payments, shipping and returns are handled by the seller or marketplace.</p></article>
     </section>
     <div class="notice">Product images and listing details are provided to help you identify the item. Please verify the exact product, materials, variant, final price, shipping and seller reviews on AliExpress before purchasing.</div>
-    <!-- Reserved affiliate link for product 4; do not publish until matching product details and images are supplied:
-         https://s.click.aliexpress.com/e/_c35o0gmN
-    -->
   </main>
   <footer><div class="wrap">© 2026 Limited Offers · <a href="affiliate-disclosure.html">Affiliate disclosure</a></div></footer>
 </body>
